@@ -1,0 +1,295 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ureza Foundation | Social, Humanitarian & Environmental Impact</title>  <!-- Google Fonts -->  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">  <!-- QR Code Library -->  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>  <style>
+    :root {
+      --primary: #1f7a5c;
+      --secondary: #f4f9f7;
+      --accent: #f0b429;
+      --dark: #1f2933;
+      --muted: #6b7280;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: var(--dark);
+      background: #ffffff;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1f7a5c, #2ea37f);
+      color: #fff;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 46px;
+      margin: 0 0 10px;
+    }
+
+    header p {
+      max-width: 800px;
+      margin: 0 auto;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    nav {
+      background: #ffffff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      padding: 15px;
+      margin: 0;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--dark);
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    section {
+      padding: 70px 20px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 34px;
+      margin-bottom: 20px;
+      color: var(--primary);
+      text-align: center;
+    }
+
+    p {
+      line-height: 1.8;
+      color: #374151;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: var(--secondary);
+      padding: 30px;
+      border-radius: 14px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: var(--primary);
+    }
+
+    .donation {
+      background: #f9fafb;
+      border: 2px dashed var(--primary);
+      border-radius: 16px;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .wallet {
+      background: #ffffff;
+      padding: 15px;
+      border-radius: 8px;
+      font-family: monospace;
+      word-break: break-all;
+      margin: 20px auto;
+      max-width: 520px;
+      border: 1px solid #e5e7eb;
+    }
+
+    .warning {
+      color: #b45309;
+      font-size: 14px;
+      margin-top: 15px;
+    }
+
+    .contributors {
+      background: var(--secondary);
+    }
+
+    .profile {
+      text-align: center;
+    }
+
+    .profile img {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: #111827;
+      color: #d1d5db;
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 14px;
+    }
+
+    footer p {
+      color: #d1d5db;
+      margin: 8px 0;
+    }
+
+  </style></head>
+<body><header>
+  <h1>Ureza Foundation</h1>
+  <p>
+    Ureza Foundation is a humanitarian and environmental non-profit organization dedicated to creating lasting social impact through compassion, sustainability, and collective responsibility.
+  </p>
+</header><nav>
+  <ul>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#mission">Our Mission</a></li>
+    <li><a href="#focus">Focus Areas</a></li>
+    <li><a href="#donate">Donate</a></li>
+    <li><a href="#contributors">Contributors</a></li>
+  </ul>
+</nav><section id="about">
+  <div class="container">
+    <h2>About Ureza Foundation</h2>
+    <p>
+      Ureza Foundation was established to respond to critical social, humanitarian, and environmental challenges affecting vulnerable communities around the world. We believe meaningful change begins when people unite with empathy and purpose.
+    </p>
+    <p>
+      Through grassroots initiatives and community-driven programs, we strive to empower individuals, protect the environment, and restore hope where it is needed most.
+    </p>
+  </div>
+</section><section id="mission">
+  <div class="container">
+    <h2>Our Mission & Vision</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Our Mission</h3>
+        <p>
+          To uplift underserved communities by providing humanitarian aid, promoting social equity, and advancing environmental sustainability through transparent and impactful initiatives.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Our Vision</h3>
+        <p>
+          A world where every individual has access to basic needs, lives with dignity, and coexists harmoniously with a protected and thriving environment.
+        </p>
+      </div>
+    </div>
+  </div>
+</section><section id="focus">
+  <div class="container">
+    <h2>Our Core Focus Areas</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Social Development</h3>
+        <p>
+          Supporting education, youth empowerment, and community development programs that foster long-term self-reliance.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Humanitarian Aid</h3>
+        <p>
+          Providing emergency relief, food assistance, healthcare support, and resources to individuals affected by crisis and poverty.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Environmental Protection</h3>
+        <p>
+          Advocating for climate action, environmental awareness, reforestation, and sustainable living practices.
+        </p>
+      </div>
+    </div>
+  </div>
+</section><section id="donate">
+  <div class="container">
+    <h2>Donate with USDT (BEP20)</h2>
+    <div class="donation">
+      <p>
+        Your donation directly supports Ureza Foundation’s humanitarian, social, and environmental programs. Every contribution—no matter the size—creates impact.
+      </p><strong>USDT (BEP20 – BNB Smart Chain)</strong>
+  <div class="wallet">0x9c12624cB28631d9f6ab5CA36f73Ca64D15A7949</div>
+
+  <div id="qrcode"></div>
+
+  <div class="warning">
+    ⚠️ Please send USDT only via the BEP20 (BNB Smart Chain) network to avoid loss of funds.
+  </div>
+</div>
+
+  </div>
+</section><section id="contributors" class="contributors">
+  <div class="container">
+    <h2>Our Contributors</h2>
+    <p style="text-align:center;">We are grateful to our early supporters who believe in our mission.</p><div class="grid">
+  <div class="card profile">
+    <img src="https://i.pravatar.cc/150?img=12" alt="Contributor">
+    <h3>Michael R. Thompson</h3>
+    <p>Philanthropist<br>California, USA</p>
+    <p><em>Contributed to humanitarian relief programs</em></p>
+  </div>
+
+  <div class="card profile">
+    <img src="https://i.pravatar.cc/150?img=32" alt="Contributor">
+    <h3>Emily Carter</h3>
+    <p>Environmental Advocate<br>Oregon, USA</p>
+    <p><em>Supported environmental sustainability projects</em></p>
+  </div>
+
+  <div class="card profile">
+    <img src="https://i.pravatar.cc/150?img=45" alt="Contributor">
+    <h3>Lucas Moreau</h3>
+    <p>Social Investor<br>Paris, France</p>
+    <p><em>Backer of social development initiatives</em></p>
+  </div>
+
+  <div class="card profile">
+    <img src="https://i.pravatar.cc/150?img=22" alt="Contributor">
+    <h3>Sophia Müller</h3>
+    <p>Human Rights Supporter<br>Berlin, Germany</p>
+    <p><em>Contributor to education and youth empowerment</em></p>
+  </div>
+</div>
+
+  </div>
+</section><footer>
+  <p>© 2025 Ureza Foundation. All Rights Reserved.</p>
+  <p>Transparency • Compassion • Sustainability</p>
+</footer><script>
+  new QRCode(document.getElementById("qrcode"), {
+    text: "0x9c12624cB28631d9f6ab5CA36f73Ca64D15A7949",
+    width: 160,
+    height: 160
+  });
+</script></body>
+</html>
